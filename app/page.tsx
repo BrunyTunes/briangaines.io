@@ -137,7 +137,7 @@ export default function Home() {
               </div>
               <div className="fact-tile">
                 <span className="fact-label">Certs</span>
-                <span className="fact-value">CompTIA Security+ (in progress)</span>
+                <span className="fact-value">CompTIA Security+</span>
               </div>
             </div>
           </div>

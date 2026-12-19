@@ -180,3 +180,39 @@ nav { position:fixed; top:0; left:0; right:0; z-index:50; height:64px; display:f
 .footer-right a:hover { color:var(--accent); }
 
 *:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+
+/* ── LIGHT THEME & TOGGLE ── */
+[data-theme="light"] {
+  --bg: #F4F1EA;
+  --bg-panel: #EBE6DC;
+  --paper: #171A21;
+  --paper-dim: #4A505E;
+  --line: rgba(23, 26, 33, 0.14);
+  --accent: #C97A00;
+}
+
+[data-theme="light"] nav {
+  background: rgba(244, 241, 234, 0.88);
+}
+
+[data-theme="light"] .hero-media img {
+  opacity: 0.14;
+}
+
+.theme-toggle {
+  margin-left: 8px;
+  padding: 6px 10px;
+  font-size: 15px;
+  line-height: 1;
+  color: var(--paper-dim);
+  background: transparent;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  cursor: pointer;
+  transition: color 180ms ease, border-color 180ms ease;
+}
+
+.theme-toggle:hover {
+  color: var(--accent);
+  border-color: var(--accent);
+}

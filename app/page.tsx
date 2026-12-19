@@ -4,7 +4,7 @@ import { useEffect, useState } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
 
-const FORMSPREE_ENDPOINT = 'https://formspree.io';
+const FORMSPREE_ENDPOINT = 'https://formspree.io/f/mqpbdrpy';
 
 function ContactForm() {
   const [status, setStatus] = useState<'idle' | 'sending' | 'sent' | 'error'>('idle');

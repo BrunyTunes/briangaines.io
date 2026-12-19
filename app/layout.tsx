@@ -28,12 +28,12 @@ const plexMono = IBM_Plex_Mono({
 })
 
 export const metadata: Metadata = {
-  title: 'Brian Gaines — Cybersecurity Portfolio',
-  description: 'Threat detection is my job. Breaking my own network is my hobby. The overlap is useful.',
+  title: 'Brian Gaines — SOC Analyst | CompTIA Security+',
+  description: 'SOC Analyst | CompTIA Security+ | 24/7 Incident Triage, IP/Network Analysis & Tier 2 Escalation | U.S. Navy Veteran (Prior Secret Clearance)',
   icons: { icon: '/favicon.svg' },
   openGraph: {
-    title: 'Brian Gaines — Cybersecurity Portfolio',
-    description: 'Threat detection is my job. Breaking my own network is my hobby.',
+    title: 'Brian Gaines — SOC Analyst | CompTIA Security+',
+    description: 'SOC Analyst | CompTIA Security+ | 24/7 Incident Triage, IP/Network Analysis & Tier 2 Escalation | U.S. Navy Veteran (Prior Secret Clearance)',
     url: 'https://briangaines.io',
     siteName: 'Brian Gaines',
     locale: 'en_US',
@@ -41,8 +41,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Brian Gaines — Cybersecurity Portfolio',
-    description: 'Threat detection is my job. Breaking my own network is my hobby.',
+    title: 'Brian Gaines — SOC Analyst | CompTIA Security+',
+    description: 'SOC Analyst | CompTIA Security+ | 24/7 Incident Triage, IP/Network Analysis & Tier 2 Escalation | U.S. Navy Veteran (Prior Secret Clearance)',
   },
 }
 
